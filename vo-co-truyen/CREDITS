@@ -1,0 +1,8 @@
+Võ cổ truyền Việt Nam — third-party assets
+
+- Be Vietnam Pro (typeface, SemiBold and Medium) — Google Fonts, SIL Open Font License 1.1 (fonts/OFL.txt).
+- Narration voice: Microsoft Edge neural TTS, voice vi-VN-NamMinhNeural, via the open-source edge-tts package (LGPL). Synthetic voice.
+  (Three lines were first generated with ElevenLabs "Phu Quy" and are NOT used in the film.)
+- Score and effects: synthesized by code (Karplus-Strong plucked strings from the Lemo-Opuscar toolkit, numpy synthesis). No samples used.
+- Rendering toolkit: Lemo-Opuscar core (MIT/see its LICENSE), Playwright/Chromium, ffmpeg.
+- No stock footage, no generated video, no images from other works. Stick figures and weapon glyphs drawn in code.
