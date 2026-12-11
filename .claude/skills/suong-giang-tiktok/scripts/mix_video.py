@@ -59,7 +59,7 @@ V={
  'u9':('9-ba-ma-bi-mat-nua',1.8,['Ba mã bí mật nữa.', 'Xây nhanh, luyện quân\\nnhanh, đổi áo.', 'Nhập thử đi!']),
  'u10':('10-dung-lang-giu-dat',2.8,['Sương Giang.', 'Dựng làng, giữ đất.', 'Chơi miễn phí\\ntrên trình duyệt.']),
  's1':('1-tuong-thanh-co-dang-xay',1.8,['Tường thành\\ncó đáng xây không?', 'Trái không tường,\\nphải có tường.', 'Xem kết quả!']),
- 's2':('2-song-sot-15-giay',1.8,['Sống sót mười lăm giây\\ntrước bầy sói.', 'Bạn làm được không?']),
+ 's2':('2-song-sot-15-giay',1.8,['Sống sót 15 giây\ntrước bầy sói.', 'Bạn làm được không?']),
  's3':('3-muoi-phut-tu-choi',1.5,['Mười phút tự chơi.', 'Từ vài dân làng\\nthành cả thị trấn.', 'Nhìn con số này!']),
  's4':('4-dem-soi-binh-minh',1.8,['Đêm nay\\nsương dày đặc.', 'Bầy sói\\nkéo đến làng.', 'Bình minh lên,\\nai còn đứng đó?']),
  's5':('5-giai-dau-thu-du',1.8,['Giải đấu thú dữ.', 'Hổ đấu gấu.', 'Kẻ thắng đấu voi.', 'Ai vô địch?']),
