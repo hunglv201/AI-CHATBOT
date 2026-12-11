@@ -1,0 +1,7 @@
+Tâm lý học hành vi hằng ngày — third-party assets
+
+- Be Vietnam Pro (typeface) — Google Fonts, SIL Open Font License 1.1 (fonts/OFL.txt).
+- Narration voice: Microsoft Edge neural TTS, voice vi-VN-NamMinhNeural, via the open-source edge-tts package. Synthetic voice.
+- Score and effects: synthesized by code (Karplus-Strong plucked strings from the Lemo-Opuscar toolkit, numpy synthesis). No samples used.
+- Rendering toolkit: Lemo-Opuscar core, Playwright/Chromium, ffmpeg.
+- No stock footage, no generated video, no images from other works. All figures and props drawn in code.
