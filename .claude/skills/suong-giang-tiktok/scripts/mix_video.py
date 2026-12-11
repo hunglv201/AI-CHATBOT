@@ -58,11 +58,21 @@ V={
  'u8':('8-ban-do-rat-lon',2.8,['Chế độ hai đấu hai\\ntrên bản đồ rất lớn.', 'Đủ chỗ cho bốn phe\\ntranh đất.']),
  'u9':('9-ba-ma-bi-mat-nua',1.8,['Ba mã bí mật nữa.', 'Xây nhanh, luyện quân\\nnhanh, đổi áo.', 'Nhập thử đi!']),
  'u10':('10-dung-lang-giu-dat',2.8,['Sương Giang.', 'Dựng làng, giữ đất.', 'Chơi miễn phí\\ntrên trình duyệt.']),
+ 's1':('1-tuong-thanh-co-dang-xay',1.8,['Tường thành\\ncó đáng xây không?', 'Trái không tường,\\nphải có tường.', 'Xem kết quả!']),
+ 's2':('2-song-sot-15-giay',1.8,['Sống sót mười lăm giây\\ntrước bầy sói.', 'Bạn làm được không?']),
+ 's3':('3-muoi-phut-tu-choi',1.5,['Mười phút tự chơi.', 'Từ vài dân làng\\nthành cả thị trấn.', 'Nhìn con số này!']),
+ 's4':('4-dem-soi-binh-minh',1.8,['Đêm nay\\nsương dày đặc.', 'Bầy sói\\nkéo đến làng.', 'Bình minh lên,\\nai còn đứng đó?']),
+ 's5':('5-giai-dau-thu-du',1.8,['Giải đấu thú dữ.', 'Hổ đấu gấu.', 'Kẻ thắng đấu voi.', 'Ai vô địch?']),
 }
 WIDE={'w0','v20','u8','u10'}   # cảnh quay màn rộng 1600x900: đặt giữa khung dọc trên nền mờ, chữ nằm phía trên
 CAP=float(os.environ.get('CAP',16.5))   # độ dài tối đa phần thân (video giới thiệu dài đặt CAP=24)
 DEL={}
 MANUAL={
+ 's1':[(0, 1.44), (1.68, 4.32), (4.4, 5.28)],
+ 's2':[(0, 2.12), (2.19, 3.28)],
+ 's3':[(0, 1.36), (1.467, 3.6), (3.68, 4.96)],
+ 's4':[(0, 1.4), (1.5, 2.92), (2.976, 5.36)],
+ 's5':[(0, 1.12), (1.28, 2.36), (2.5, 3.68), (3.947, 5.12)],
  'u1':[(0, 1.31), (1.68, 2.91), (3.32, 4.68), (5.0, 6.48)],
  'u2':[(0, 1.92), (2.32, 3.47)],
  'u3':[(0, 1.13), (1.44, 4.11)],
