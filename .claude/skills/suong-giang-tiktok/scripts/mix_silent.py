@@ -6,7 +6,7 @@ FB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 HERE=os.path.dirname(os.path.abspath(__file__))
 # mã: (tên file, giây bắt đầu cắt, độ dài phần thân, [(t0,t1,chữ)], nốt nhạc gốc Hz)
 S={
- 't1':('1-bao-nhieu-linh-ha-mot-voi',1.8,36,[(0.3,3.4,'Bao nhiêu lính giáo\nhạ được một con voi?')],196),
+ 't1':('1-bao-nhieu-linh-ha-mot-voi',1.8,31,[(0.3,3.4,'Bao nhiêu lính giáo\nhạ được một con voi?')],196),
  't2':('2-thay-lang-co-dang-luyen',1.8,17,[(0.2,3.2,'Thầy lang có\nđáng luyện không?')],220),
  't3':('3-cung-thu-tren-doi',1.8,17,[(0.2,3.2,'Cung thủ lên đồi\ncó mạnh hơn không?')],196),
  't4':('4-mot-hay-ba-choi-canh',1.8,17,[(0.2,3.2,'Một hay ba\nchòi canh?')],247),

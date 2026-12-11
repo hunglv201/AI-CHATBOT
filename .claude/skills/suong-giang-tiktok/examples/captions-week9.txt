@@ -1,0 +1,47 @@
+Bạn là trợ lý điền form TikTok Studio. Hãy HẸN LỊCH đăng 10 video dưới đây trên tài khoản đang đăng nhập (kênh Sương Giang), từ 13/12 đến 15/12. Tuyệt đối KHÔNG bấm đăng ngay.
+
+Trước khi bắt đầu: mở danh sách video đã lên lịch trong TikTok Studio. Nếu khung giờ nào dưới đây đã có video khác hẹn sẵn thì DỪNG và hỏi tôi, đừng ghi đè.
+
+Cách làm cho từng video:
+1. Vào TikTok Studio > Tải lên, chọn file trong thư mục Downloads (thư mục giải nén suong-giang-10-video-moi) theo đúng tên ở cột "File".
+2. Dán nguyên văn "Caption" (gồm cả hashtag).
+3. Bật mục "Nội dung do AI tạo" (AI-generated content).
+4. Quyền xem: Mọi người. Bình luận, Duet, Stitch để mặc định.
+5. Chọn "Lên lịch", đặt đúng ngày và giờ theo múi giờ của trình duyệt, rồi bấm Lên lịch.
+6. Sau mỗi video báo ngắn gọn: tên file, ngày giờ đã hẹn, thành công hay lỗi.
+
+Nếu gặp đăng nhập, mã xác minh, captcha, cảnh báo bản quyền hay lỗi lặp 2 lần thì DỪNG và hỏi tôi. Nếu file chưa có trong Downloads thì bỏ qua, ghi lại, làm tiếp video sau. Không xoá hay sửa video đã đăng trước đó.
+
+LỊCH
+
+13/12 12:00 | File: 1-bao-nhieu-linh-ha-mot-voi.mp4
+Caption: Bao nhiêu lính giáo hạ được một con voi chiến? 🐘 Mình thử 3 lần với 4, 8 và 12 lính. Kết quả khiến mình bất ngờ, bạn đoán trước nhé! Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #voichien #linhgiao #thinghiem #indiegame #AI #suonggiang #xuhuong
+
+13/12 18:00 | File: 6-hoang-hon-ven-song.mp4
+Caption: Hoàng hôn ở làng ven sông 🌇 Khói bếp lên, thuyền về bến. Một ngày nữa lại trôi qua. Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #canhdep #hoanghon #indiegame #AI #suonggiang #xuhuong
+
+13/12 21:00 | File: 8-ba-meo-xay-lang.mp4
+Caption: Ba mẹo xây làng nhanh 🏘️ 1. Xây nhà trước. 2. Trồng ruộng. 3. Luyện quân sau. Bạn làm theo thứ tự nào? Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #meochoi #xaylang #indiegame #AI #suonggiang #xuhuong
+
+14/12 09:00 | File: 2-thay-lang-co-dang-luyen.mp4
+Caption: Thầy lang có đáng luyện không? 💚 Hai đội giống hệt nhau, một đội có hai thầy lang. Kết quả trong lần thử này là gì? Bình luận đoán trước! Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #thaylang #sosanh #indiegame #AI #suonggiang #xuhuong
+
+14/12 12:00 | File: 9-mua-roi-tren-lang.mp4
+Caption: Mưa rơi trên làng 🌧️ Nghe thôi cũng thấy yên. Bạn thích nghe mưa không? Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #canhdep #mua #indiegame #AI #suonggiang #xuhuong
+
+14/12 18:00 | File: 10-hai-tuong-dau-mot-voi.mp4
+Caption: Hai tướng quân đấu một voi chiến 🐘⚔️ Ai thắng? Xem kết quả ở cuối video! Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #tuongquan #voichien #indiegame #AI #suonggiang #xuhuong
+
+14/12 21:00 | File: 3-cung-thu-tren-doi.mp4
+Caption: Cung thủ lên đồi có mạnh hơn đứng đất bằng không? 🏹 Cùng 5 cung thủ, cùng 5 lính giáo xông lên. Xem số người còn sống! Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #cungthu #meochoi #indiegame #AI #suonggiang #xuhuong
+
+15/12 09:00 | File: 7-mot-ngay-cua-dan-lang.mp4
+Caption: Một ngày của dân làng trôi nhanh thế nào? ⏰ Đồng hồ chạy từ sáng đến đêm rồi lại sáng, làng cũng lớn dần theo. Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #motngayolang #timelapse #indiegame #AI #suonggiang #xuhuong
+
+15/12 12:00 | File: 4-mot-hay-ba-choi-canh.mp4
+Caption: Một hay ba chòi canh? 🗼 Cùng 3 lính, cùng 10 con sói tấn công. Số lính còn sống nói lên tất cả. Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #choicanh #phongthu #indiegame #AI #suonggiang #xuhuong
+
+15/12 18:00 | File: 5-len-doi-co-manh-hon.mp4
+Caption: Lên đời có mạnh hơn thật không? ⚔️ Sáu lính giáo đời 1 đấu sáu lính giáo đời 4. Bạn đoán bên nào thắng? Game có AI hỗ trợ làm, nhạc nền tổng hợp 🤖 Link ở bio 👇 #game #gameviet #lendoi #sosanh #indiegame #AI #suonggiang #xuhuong
+
+Khi xong, liệt kê bảng: file, ngày giờ hẹn, trạng thái.

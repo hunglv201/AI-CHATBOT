@@ -37,11 +37,11 @@ const only=process.argv[2];
  // t2 thầy lang: A/B xếp chồng
  await rec('t2',20,ev(`SG.start(1,5,0,1);${base}${LAB}G.teams[0].age=3;G.teams[1].age=3;look(cx,cy,1.0);
    const mk=(bx,by,heal)=>{const mine=[],en=[];for(let k=0;k<6;k++){SG.spawn('spear',0,bx-2+(k%3)*.5,by+1.6+((k/3)|0)*.6);SG.spawn('spear',1,bx+1.6+(k%3)*.5,by-1.8+((k/3)|0)*.6)}if(heal){SG.spawn('healer',0,bx-3,by+2.2);SG.spawn('healer',0,bx-3.4,by+2.8)}};
-   mk(cx-3,cy-4,false);const idsA=G.units.filter(u=>u.team===0).map(u=>u.id);mk(cx+3,cy+4,true);const idsB=G.units.filter(u=>u.team===0&&!idsA.includes(u.id)).map(u=>u.id);
+   mk(cx-3,cy-4,false);const idsA=G.units.filter(u=>u.team===0).map(u=>u.id);mk(cx+3,cy+4,true);const idsB=G.units.filter(u=>u.team===0&&!idsA.includes(u.id)).map(u=>u.id);const spB=G.units.filter(u=>u.team===0&&u.type==='spear'&&!idsA.includes(u.id)).map(u=>u.id);
    window.__lab('KHÔNG CÓ THẦY LANG','top:300px;font-size:34px');window.__lab('CÓ 2 THẦY LANG','top:820px;font-size:34px');const res=window.__lab('','top:560px;font-size:36px;color:#8aff9a');
    const enA=G.units.filter(u=>u.team===1).slice(0,6).map(u=>u.id),enB=G.units.filter(u=>u.team===1).slice(6).map(u=>u.id);
-   setTimeout(()=>{const mA=idsA.filter(id=>G.ents.get(id).type==='spear'),mB=idsB.filter(id=>G.ents.get(id).type==='spear');mA.forEach((id,k)=>{G.ents.get(id).order={type:'attack',id:enA[k],user:1};G.ents.get(enA[k]).order={type:'attack',id,user:1}});mB.forEach((id,k)=>{G.ents.get(id).order={type:'attack',id:enB[k],user:1};G.ents.get(enB[k]).order={type:'attack',id,user:1}})},2200);
-   setTimeout(()=>{const a=window.__alive(idsA.filter(id=>G.ents.get(id).type==='spear')),b=window.__alive(idsB.filter(id=>G.ents.get(id).type==='spear'));res.textContent='CÒN SỐNG: '+a+'/6  vs  '+b+'/6'},15500)`));
+   setTimeout(()=>{const mA=idsA,mB=spB;mA.forEach((id,k)=>{G.ents.get(id).order={type:'attack',id:enA[k],user:1};G.ents.get(enA[k]).order={type:'attack',id,user:1}});mB.forEach((id,k)=>{G.ents.get(id).order={type:'attack',id:enB[k],user:1};G.ents.get(enB[k]).order={type:'attack',id,user:1}})},2200);
+   setTimeout(()=>{const a=window.__alive(idsA),b=window.__alive(spB);res.textContent='CÒN SỐNG: '+a+'/6  vs  '+b+'/6'},15500)`));
  // t3 cung thủ trên đồi vs dưới đất
  await rec('t3',20,ev(`SG.start(1,5,0,1);${base}${LAB}G.teams[0].age=3;G.teams[1].age=3;look(cx,cy,1.0);
    const mk=(bx,by,hill)=>{if(hill)for(let y=by+0;y<=by+3;y++)for(let x=bx-4;x<=bx-1;x++)G.hill[y*N+x]=1;for(let k=0;k<5;k++){SG.spawn('archer',0,bx-3+(k%2)*.6,by+1.2+((k/2)|0)*.6);SG.spawn('spear',1,bx+2.5+(k%3)*.5,by-1.4+((k/3)|0)*.6)}};
