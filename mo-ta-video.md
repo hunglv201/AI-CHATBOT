@@ -126,3 +126,18 @@ Hiệu ứng gấu trắng: càng cố không nghĩ đến điều gì, ta càng
 0:25 Chấp nhận, rồi chuyển hướng
 
 #hieuungtamly #gautrang #suynghi #tamlyhoc #nguoique
+
+---
+
+# Caption TikTok (ngắn, hook ở đầu)
+
+1. **Võ cổ truyền:** Bạn biết bao nhiêu loại võ cổ truyền Việt Nam? 🥋 Quyền, binh khí, đấu vật và một sợi dây truyền qua nhiều đời. #vocotruyen #vothuatVietNam #BinhDinh #nguoique #fyp
+2. **Thói quen vô thức:** Rung chân, quên việc khi qua cửa, bấm bút liên tục... Cơ thể bạn đang nói gì? 🧠 #tamlyhoc #thoiquen #hieuungnguongcua #nguoique #fyp
+3. **Hiệu ứng tâm lý:** Ai cũng từng là nhân vật chính của một trong ba hiệu ứng này 😅 #hieuungtamly #DunningKruger #kemaodanh #tamlyhoc #fyp
+4. **Tình huống xã hội:** Gặp người quen mà quên tên? Đọc tin nhắn rồi để đó? Bạn không đơn độc 🙈 #tamlygiaotiep #ngaingung #tinnhan #nguoique #fyp
+5. **Giấc mơ:** Vì sao mơ thấy rơi lại giật mình? Bóng đè là gì? 😴 Giải thích dễ hiểu. #giacmo #bongde #thankinhhoc #nguoique #fyp
+6. **Trì hoãn:** Nằm lướt điện thoại cho đến khi báo thức nổ tung rồi hóa siêu nhân ⏰ Có ai thế không? #trihoan #deadline #nangsuat #nguoique #fyp
+7. **Đói đi siêu thị:** Đói mà đi siêu thị là xe đẩy đầy đồ vô tội vạ 🛒 Tại ghrelin đấy! #ghrelin #muasam #tamlyhoc #nguoique #fyp
+8. **Gấu trắng:** ĐỪNG nghĩ đến con gấu trắng 🐻‍❄️ ...Bạn vừa nghĩ đến nó rồi đúng không? #hieuunggautrang #tamlyhoc #suynghi #nguoique #fyp
+
+Lưu ý: các phim hiện là ngang 16:9; TikTok hợp bản dọc 9:16.
