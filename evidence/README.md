@@ -40,6 +40,10 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 34 | Vô địch: cảnh nâng cúp, mở khóa Hắc Phong | Đạt | 23, 24 |
 | 35 | Mở khóa vợt, vệt cầu, màu áo theo số trận thắng; không đổi chỉ số | Đạt | 10 |
 | 36 | Dữ liệu lưu bị hỏng vẫn mở được game | Đạt | kiểm tra logic |
+| 37 | Góc máy: cầu ra ngoài màn hình 28% thời gian ở bản cũ, còn 11% (chỉ quả lốp rất cao, có mũi tên chỉ); điện thoại 0% | Đạt | 25, 26 |
+| 38 | Trợ giúp Nhiều: người chơi giả bấm lệch 0,18 giây, phản xạ 0,4 giây đỡ được 95% số cầu; tắt trợ giúp còn 71% | Đạt | kiểm tra logic |
+| 39 | Bấm sớm vẫn trúng, kéo ngược hướng thì nghe theo người chơi, nút nên bấm sáng lên | Đạt | 25, 26 |
+| 40 | Menu, bảng điểm, nút đánh, cài đặt, bảng kết quả mới; vừa khung ở 3 cỡ màn hình | Đạt | 25, 26 |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
