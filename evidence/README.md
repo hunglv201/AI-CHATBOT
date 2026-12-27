@@ -11,14 +11,24 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 5 | Vận tốc rơi tối đa của cầu 6,80 m/s | Đạt | kiểm tra logic |
 | 6 | Đánh trọn ván với máy Dễ, Vừa, Khó (chạm 7) | Đạt | 01, 02, 03, 04 |
 | 7 | Đấu lại sau khi hết ván | Đạt | kiểm tra logic |
-| 8 | Tập luyện đủ 6 bài | Đạt | 05 |
+| 8 | Tập luyện đủ 7 bài | Đạt | 05 |
 | 9 | Hai người, cả hai bộ phím đều đánh được | Đạt | 06 |
 | 10 | Tạm dừng, nhớ cài đặt sau khi tải lại | Đạt | 07 |
-| 11 | Điện thoại 390×844: menu, nút giao cầu, cần di chuyển, không tràn ngang | Đạt | 08, 09 |
-| 12 | Nhân vật nhìn gần | Xem bằng mắt | 10, 11 |
-| 13 | Góc nhìn cao và góc nhìn gần khi lùi cuối sân | Xem bằng mắt | 12, 13 |
+| 11 | Điện thoại 390×844: menu, chọn người, nút giao cầu, cần di chuyển, không tràn ngang | Đạt | 08, 09, 16 |
+| 12 | Chọn nhân vật cho hai bên, chọn trùng thì đổi chỗ, chỉ số áp vào trận | Đạt | 10, 14 |
+| 13 | Chiếu lại: không đổi tỉ số và vị trí, bỏ qua được, tự kết thúc, tắt được | Đạt | 15 |
+| 14 | Tuyệt kỹ: chỉ dùng khi khí đầy và đang đánh, trận dừng lúc vận công, không bị kẹt | Đạt | 18 |
+| 15 | 10 tuyệt kỹ, mỗi chiêu 45 quả từ vị trí ngẫu nhiên: 450/450 quả rơi trong sân đối thủ | Đạt | kiểm tra logic |
+| 16 | Trong trận thật, cả người chơi lẫn máy đều dùng tuyệt kỹ | Đạt | kiểm tra logic |
+| 17 | Cân bằng 10 nhân vật (máy đấu máy, 720 điểm mỗi người): tỉ lệ thắng điểm 45–55% | Đạt | kiểm tra logic |
+| 18 | Nhớ sân, trang phục, nhân vật sau khi tải lại; đổi nhân vật nhiều lần không phình cảnh | Đạt | kiểm tra logic |
+| 19 | Biểu cảm và lời thoại hài sau mỗi điểm | Xem bằng mắt | 11, 17 |
+| 20 | Năm sân | Xem bằng mắt | 19 |
+| 21 | Góc nhìn cao và góc nhìn gần khi lùi cuối sân | Xem bằng mắt | 12, 13 |
 
-Video: `video-choi-thu.mp4` (quay trước lần chỉnh góc nhìn cao và thẻ phím tự ẩn)
+Video: `video-tuyet-ky.mp4`. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
+
+Nhân vật chốn chùa là thiết kế riêng theo tinh thần truyện tranh võ hài, không sao chép nhân vật có bản quyền.
 
 ## Chưa kiểm tra
 
