@@ -20,13 +20,18 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 14 | Tuyệt kỹ: chỉ dùng khi khí đầy và đang đánh, trận dừng lúc vận công, không bị kẹt | Đạt | 18 |
 | 15 | 15 tuyệt kỹ, mỗi chiêu 45 quả từ vị trí ngẫu nhiên: 675/675 quả rơi trong sân đối thủ | Đạt | kiểm tra logic |
 | 16 | Trong trận thật, cả người chơi lẫn máy đều dùng tuyệt kỹ | Đạt | kiểm tra logic |
-| 17 | Cân bằng 15 nhân vật (máy đấu máy, 896 điểm mỗi người): tỉ lệ thắng điểm 46–53% | Đạt | kiểm tra logic |
+| 17 | Cân bằng 15 nhân vật (máy đấu máy, 896 điểm mỗi người): tỉ lệ thắng điểm 44–54% | Đạt | kiểm tra logic |
 | 18 | Nhớ sân, trang phục, nhân vật sau khi tải lại; đổi nhân vật nhiều lần không phình cảnh | Đạt | kiểm tra logic |
 | 19 | Biểu cảm và lời thoại hài sau mỗi điểm | Xem bằng mắt | 11, 17 |
 | 20 | Năm sân, thêm vỉa hè phố ban đêm | Xem bằng mắt | 19 |
 | 21 | Góc nhìn cao và góc nhìn gần khi lùi cuối sân | Xem bằng mắt | 12, 13 |
 | 22 | Mỗi sân giữ đúng màu và hoa văn mặt sân, dù mở game ở sân nào | Đạt | kiểm tra logic |
 | 23 | 15 nhân vật, mỗi người một tuyệt kỹ riêng | Đạt | 10, 18 |
+| 24 | Độ đều chuyển động của quả cầu: chênh lệch bước lớn nhất giữa hai khung hình liền nhau | Đạt: 4% (bản trước 97%) | kiểm tra logic |
+| 25 | Khựng khi tung chiêu lần đầu và khi chiêu chạm sân (Đạo Sĩ, phần xử lý của CPU) | Đạt: 16 ms và 6 ms (bản trước 53 ms và 39 ms) | đo thời gian |
+| 26 | Tự hạ đồ họa khi máy đuối, giữ nguyên trên máy khóa 30 hình/giây, tôn trọng lựa chọn tay | Đạt | kiểm tra logic |
+| 27 | Phản đòn: đón đúng tâm 40/40 lần phản được, đón lệch 0/20; 40/40 quả phản rơi trong sân đối thủ | Đạt | 20 |
+| 28 | Đối chiêu khi cả hai cùng có khí; trận đứng yên trong lúc diễn cảnh | Đạt | 20 |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
