@@ -16,8 +16,9 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 10 | Tạm dừng, nhớ cài đặt sau khi tải lại | Đạt | 07 |
 | 11 | Điện thoại 390×844: menu, nút giao cầu, cần di chuyển, không tràn ngang | Đạt | 08, 09 |
 | 12 | Nhân vật nhìn gần | Xem bằng mắt | 10, 11 |
+| 13 | Góc nhìn cao và góc nhìn gần khi lùi cuối sân | Xem bằng mắt | 12, 13 |
 
-Video: `video-choi-thu.mp4`
+Video: `video-choi-thu.mp4` (quay trước lần chỉnh góc nhìn cao và thẻ phím tự ẩn)
 
 ## Chưa kiểm tra
 
