@@ -18,15 +18,15 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 12 | Chọn nhân vật cho hai bên, chọn trùng thì đổi chỗ, chỉ số áp vào trận | Đạt | 10, 14 |
 | 13 | Chiếu lại: không đổi tỉ số và vị trí, bỏ qua được, tự kết thúc, tắt được | Đạt | 15 |
 | 14 | Tuyệt kỹ: chỉ dùng khi khí đầy và đang đánh, trận dừng lúc vận công, không bị kẹt | Đạt | 18 |
-| 15 | 15 tuyệt kỹ, mỗi chiêu 45 quả từ vị trí ngẫu nhiên: 675/675 quả rơi trong sân đối thủ | Đạt | kiểm tra logic |
+| 15 | 16 tuyệt kỹ, mỗi chiêu 45 quả từ vị trí ngẫu nhiên: 720/720 quả rơi trong sân đối thủ | Đạt | kiểm tra logic |
 | 16 | Trong trận thật, cả người chơi lẫn máy đều dùng tuyệt kỹ | Đạt | kiểm tra logic |
-| 17 | Cân bằng 15 nhân vật (máy đấu máy, 896 điểm mỗi người): tỉ lệ thắng điểm 44–54% | Đạt | kiểm tra logic |
+| 17 | Cân bằng 16 nhân vật (máy đấu máy, 840–960 điểm mỗi người): tỉ lệ thắng điểm 47–54% | Đạt | kiểm tra logic |
 | 18 | Nhớ sân, trang phục, nhân vật sau khi tải lại; đổi nhân vật nhiều lần không phình cảnh | Đạt | kiểm tra logic |
 | 19 | Biểu cảm và lời thoại hài sau mỗi điểm | Xem bằng mắt | 11, 17 |
 | 20 | Năm sân, thêm vỉa hè phố ban đêm | Xem bằng mắt | 19 |
 | 21 | Góc nhìn cao và góc nhìn gần khi lùi cuối sân | Xem bằng mắt | 12, 13 |
 | 22 | Mỗi sân giữ đúng màu và hoa văn mặt sân, dù mở game ở sân nào | Đạt | kiểm tra logic |
-| 23 | 15 nhân vật, mỗi người một tuyệt kỹ riêng | Đạt | 10, 18 |
+| 23 | 16 nhân vật, mỗi người một tuyệt kỹ riêng | Đạt | 10, 18 |
 | 24 | Độ đều chuyển động của quả cầu: chênh lệch bước lớn nhất giữa hai khung hình liền nhau | Đạt: 4% (bản trước 97%) | kiểm tra logic |
 | 25 | Khựng khi tung chiêu lần đầu và khi chiêu chạm sân (Đạo Sĩ, phần xử lý của CPU) | Đạt: 16 ms và 6 ms (bản trước 53 ms và 39 ms) | đo thời gian |
 | 26 | Tự hạ đồ họa khi máy đuối, giữ nguyên trên máy khóa 30 hình/giây, tôn trọng lựa chọn tay | Đạt | kiểm tra logic |
@@ -35,6 +35,11 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 29 | Màn giới thiệu đấu thủ: hiện tên, tuyệt kỹ, câu khích tướng; bấm phím hoặc chạm để bỏ qua, không giao cầu nhầm | Đạt | 21 |
 | 30 | Thời tiết: nắng, mưa, tuyết, gió lá; đường cầu giống hệt nhau ở cả bốn kiểu | Đạt | 21 |
 | 31 | 9 nét mặt, đổi đúng lúc choáng, nghiến răng, hốt hoảng | Đạt | 22 |
+| 32 | Võ lâm đại hội: bốc thăm 4 đối thủ khác nhau và trùm cuối, đủ 5 sân, độ khó tăng dần, chạm 7 | Đạt | 23, 24 |
+| 33 | Thua thì đấu lại trận đó; tải lại trang vẫn còn vòng đấu; về menu trả lại cài đặt riêng | Đạt | kiểm tra logic |
+| 34 | Vô địch: cảnh nâng cúp, mở khóa Hắc Phong | Đạt | 23, 24 |
+| 35 | Mở khóa vợt, vệt cầu, màu áo theo số trận thắng; không đổi chỉ số | Đạt | 10 |
+| 36 | Dữ liệu lưu bị hỏng vẫn mở được game | Đạt | kiểm tra logic |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
