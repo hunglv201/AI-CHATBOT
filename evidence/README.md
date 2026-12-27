@@ -54,6 +54,11 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 48 | Online với hai tài khoản thật trên trang Claude | Chưa thử được ở đây | |
 | 49 | Bong bóng lời thoại không tràn mép màn hình điện thoại | Đạt | ảnh kiểm tra |
 | 50 | Online: chủ phòng một mình thấy chỗ của mình và chọn được nhân vật (đã sửa lỗi) | Đạt | kiểm tra logic |
+| 51 | Cú đánh có hiệu ứng riêng: đập, chuẩn tâm, chạm thường; bụi chân, vết nứt khi đập trúng sân | Đạt | `31-hieu-ung-danh.jpg` |
+| 52 | Tuyệt kỹ: khung hình mực khi chạm cầu, viền sáng nhân vật, hạt không che mặt | Đạt | `32-tuyet-ky-khung-muc.jpg` |
+| 53 | Đếm số chạm từ lần thứ 6; chữ "Đập!" và bảng ghi điểm không đè nhau, không che đối thủ | Đạt | kiểm tra logic, `31-hieu-ung-danh.jpg` |
+| 54 | Bật "giảm chuyển động" thì không rung, không nhòe, không khung hình mực, vẫn chơi bình thường | Đạt | kiểm tra logic và đọc mã |
+| 55 | Thời gian vẽ mỗi khung không tăng (433 ms so với 441 ms bản cũ, máy thử không có card đồ họa) | Đạt | đo trực tiếp |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
