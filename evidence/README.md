@@ -32,6 +32,9 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 26 | Tự hạ đồ họa khi máy đuối, giữ nguyên trên máy khóa 30 hình/giây, tôn trọng lựa chọn tay | Đạt | kiểm tra logic |
 | 27 | Phản đòn: đón đúng tâm 40/40 lần phản được, đón lệch 0/20; 40/40 quả phản rơi trong sân đối thủ | Đạt | 20 |
 | 28 | Đối chiêu khi cả hai cùng có khí; trận đứng yên trong lúc diễn cảnh | Đạt | 20 |
+| 29 | Màn giới thiệu đấu thủ: hiện tên, tuyệt kỹ, câu khích tướng; bấm phím hoặc chạm để bỏ qua, không giao cầu nhầm | Đạt | 21 |
+| 30 | Thời tiết: nắng, mưa, tuyết, gió lá; đường cầu giống hệt nhau ở cả bốn kiểu | Đạt | 21 |
+| 31 | 9 nét mặt, đổi đúng lúc choáng, nghiến răng, hốt hoảng | Đạt | 22 |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
