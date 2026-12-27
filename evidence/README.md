@@ -53,6 +53,7 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 47 | Online: khách rời thì máy đánh thay, chủ phòng rời thì khách được báo, dữ liệu xấu không làm hỏng trận | Đạt | kiểm tra logic |
 | 48 | Online với hai tài khoản thật trên trang Claude | Chưa thử được ở đây | |
 | 49 | Bong bóng lời thoại không tràn mép màn hình điện thoại | Đạt | ảnh kiểm tra |
+| 50 | Online: chủ phòng một mình thấy chỗ của mình và chọn được nhân vật (đã sửa lỗi) | Đạt | kiểm tra logic |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 

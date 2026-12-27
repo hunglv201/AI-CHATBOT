@@ -1524,7 +1524,7 @@ const net=(()=>{
   async function join(c,asHost){if(busy||!room)return;busy=true;msg=asHost?'Đang tạo phòng…':'Đang vào phòng…';view_();
     try{rm=await room.join('cp-'+c.toLowerCase())}catch(e){rm=null;busy=false;msg='Chưa vào được phòng này. Thử lại sau vài giây.';view_();return}
     busy=false;msg='';code=c;role=asHost?'host':'guest';hp='';lastN=0;match=0;phase=0;sl=[null,null,null,null];L=null;seen={};ev=[];const self=rm.peers().find(p=>p.sameTab);me=self?self.peer:'';
-    if(asHost){cs=[opt.c0,opt.c1,opt.c2,opt.c3];lobby()}else say(rm,{c:opt.c0,w:-1,i:null,k:null});
+    if(asHost){cs=[opt.c0,opt.c1,opt.c2,opt.c3];sl[0]=me||null;lobby()}else say(rm,{c:opt.c0,w:-1,i:null,k:null});
     rm.onPeers(peers_,()=>{drop();msg='Phòng đã đóng.';view_()});view_()}
   function peers_(){if(!rm)return;const all=rm.peers(),self=all.find(p=>p.sameTab);if(self)me=self.peer;
     if(role==='host')seat();else{const h=all.find(p=>p.peer===hp)||(!hp&&all.find(p=>p.presence.h===1&&!p.sameTab));
@@ -1533,7 +1533,7 @@ const net=(()=>{
     if(!$('net').hidden)view_()}
   const good=l=>l&&typeof l==='object'&&Array.isArray(l.s)&&Array.isArray(l.c)&&l.c.length===4&&l.c.every(okC)&&(l.s.length===4||l.s.length===2)&&!!SC[l.sc]&&!!CAP[l.pt]&&Number.isInteger(l.n);
   // Chủ phòng xếp chỗ: khách vào chỗ trống, được đổi sang chỗ trống khác khi chưa đấu
-  function seat(){const here=new Map(rm.peers().filter(p=>p.kind==='viewer').map(p=>[p.peer,p]));sl[0]=me;let ch=false;
+  function seat(){const here=new Map(rm.peers().filter(p=>p.kind==='viewer').map(p=>[p.peer,p]));let ch=sl[0]!==me;sl[0]=me;
     for(let i=1;i<4;i++)if(sl[i]&&(i>=size()||away(sl[i],here.has(sl[i]),phase?5:1.5))){const was=here.get(sl[i]);if(phase===1&&P[i]&&!was&&!P[i].ai){P[i].rm=false;P[i].ai={...LEVELS[1]};put('x',i);ui.say('Một người đã rời trận',S.dbl?'Máy đánh thay':'Máy đánh tiếp với bạn',2.4)}sl[i]=null;ch=true}
     if(phase===0){for(const[id,p]of here){if(id===me)continue;let i=sl.indexOf(id);if(i<0){i=[1,2,3].find(j=>j<size()&&!sl[j]);if(i===undefined)continue;sl[i]=id;ch=true;delete pickd[id]}
         const w=p.presence.w;if(Number.isInteger(w)&&w>0&&w<size()&&w!==i&&!sl[w]&&seen[id]!==w){sl[w]=id;sl[i]=null;const c=cs[i];cs[i]=cs[w];cs[w]=c;i=w;ch=true}seen[id]=w;
