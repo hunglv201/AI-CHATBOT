@@ -44,6 +44,9 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 38 | Trợ giúp Nhiều: người chơi giả bấm lệch 0,18 giây, phản xạ 0,4 giây đỡ được 95% số cầu; tắt trợ giúp còn 71% | Đạt | kiểm tra logic |
 | 39 | Bấm sớm vẫn trúng, kéo ngược hướng thì nghe theo người chơi, nút nên bấm sáng lên | Đạt | 25, 26 |
 | 40 | Menu, bảng điểm, nút đánh, cài đặt, bảng kết quả mới; vừa khung ở 3 cỡ màn hình | Đạt | 25, 26 |
+| 41 | Đánh đôi: 260 điểm máy đấu máy, đủ 4 người giao và đánh, đúng người giao, người nhận, ô giao; hai đội 130–130 | Đạt | 27, 28 |
+| 42 | Đánh đôi: dải biên 46 cm tính trong sân, đánh đơn tính ngoài | Đạt | kiểm tra logic |
+| 43 | Đánh đôi: hai người cùng phe chung bàn phím; quay lại đánh đơn sạch sẽ | Đạt | kiểm tra logic |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
