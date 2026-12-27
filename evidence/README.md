@@ -47,6 +47,12 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 41 | Đánh đôi: 260 điểm máy đấu máy, đủ 4 người giao và đánh, đúng người giao, người nhận, ô giao; hai đội 130–130 | Đạt | 27, 28 |
 | 42 | Đánh đôi: dải biên 46 cm tính trong sân, đánh đơn tính ngoài | Đạt | kiểm tra logic |
 | 43 | Đánh đôi: hai người cùng phe chung bàn phím; quay lại đánh đơn sạch sẽ | Đạt | kiểm tra logic |
+| 44 | Chơi online, phòng giả lập 2 trang trễ 60–140 ms: vào phòng, chọn nhân vật, tỉ số hai máy khớp, kết thúc, đấu lại | Đạt | 29 |
+| 45 | Chơi online đôi: 3 người và 1 máy, đổi chỗ, vị trí 4 người khớp | Đạt | kiểm tra logic |
+| 46 | Online: khách bấm là chạy sau 56–72 ms trên máy thử, không giật vị trí | Đạt | kiểm tra logic |
+| 47 | Online: khách rời thì máy đánh thay, chủ phòng rời thì khách được báo, dữ liệu xấu không làm hỏng trận | Đạt | kiểm tra logic |
+| 48 | Online với hai tài khoản thật trên trang Claude | Chưa thử được ở đây | |
+| 49 | Bong bóng lời thoại không tràn mép màn hình điện thoại | Đạt | ảnh kiểm tra |
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
