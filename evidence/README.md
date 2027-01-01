@@ -59,6 +59,18 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 53 | Đếm số chạm từ lần thứ 6; chữ "Đập!" và bảng ghi điểm không đè nhau, không che đối thủ | Đạt | kiểm tra logic, `31-hieu-ung-danh.jpg` |
 | 54 | Bật "giảm chuyển động" thì không rung, không nhòe, không khung hình mực, vẫn chơi bình thường | Đạt | kiểm tra logic và đọc mã |
 | 55 | Thời gian vẽ mỗi khung không tăng (433 ms so với 441 ms bản cũ, máy thử không có card đồ họa) | Đạt | đo trực tiếp |
+| 56 | Bản "Phố Hội": ảnh 01–32 và video là thiết kế cũ; ảnh từ 33 trở đi là thiết kế mới | Ghi chú | 33–36 |
+| 57 | Cốt truyện 8 hồi: mỗi hồi thua, đấu lại, thắng, xem thoại, nhận sao, lưu, tải lại trang; hồi 8 mở khóa Hắc Phong | Đạt | kiểm tra logic, 36 |
+| 58 | 16 tuyệt kỹ nổ đúng lúc cầu chạm sân, không lỗi; thêm 4 nhân vật mặc áo đấu | Đạt | 34 chụp trong trận; 33 là cảnh dựng sẵn để nhìn rõ từng chiêu |
+| 59 | 19 cây hiệu ứng (137 lớp) hợp lệ theo schema 4.3 của GameFactory-3A | Đạt | kiểm bằng `jsonschema` |
+| 60 | Lưới hiệu ứng được dùng lại, không tăng thêm sau 6 vòng chạy hết các cây | Đạt | kiểm tra logic |
+| 61 | Thời gian vẽ khung lúc tuyệt kỹ nổ 435–441 ms so với 435 ms lúc thường (máy thử không có card đồ họa) | Đạt | đo trực tiếp |
+| 62 | Đấu máy, đánh đôi, hai người, tập luyện, đại hội 5 vòng, giảm chuyển động, 6 kiểu dữ liệu lưu hỏng hoặc lạ | Đạt | kiểm tra logic |
+| 63 | Online trên bản mới: mới kiểm tra mở được bảng chơi online, chưa chạy lại trận hai máy | Chưa đủ | |
+
+## Phần dùng từ GameFactory-3A
+
+[GameFactory-3A](https://github.com/OpenDCAI/GameFactory-3A) của OpenDCAI, giấy phép Apache-2.0. Game dùng định dạng cây hiệu ứng (schema 4.3) và làm theo tài liệu thiết kế nhân vật, cảm giác chơi, hiệu ứng của khung này. Bộ chạy hiệu ứng trên Three.js là mã viết riêng, vì khung này chỉ có bộ chạy cho Unreal, Unity và Godot. Chưa dùng phần sinh ảnh và mô hình 3D bằng AI.
 
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
@@ -67,4 +79,5 @@ Nhân vật chốn chùa là thiết kế riêng theo tinh thần truyện tranh
 ## Chưa kiểm tra
 
 - Độ mượt trên máy có card đồ họa và trên điện thoại thật.
+- Trận online giữa hai máy trên bản thiết kế mới.
 - Âm thanh (môi trường kiểm thử không có loa).
