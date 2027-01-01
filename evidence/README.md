@@ -67,6 +67,12 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 | 61 | Thời gian vẽ khung lúc tuyệt kỹ nổ 435–441 ms so với 435 ms lúc thường (máy thử không có card đồ họa) | Đạt | đo trực tiếp |
 | 62 | Đấu máy, đánh đôi, hai người, tập luyện, đại hội 5 vòng, giảm chuyển động, 6 kiểu dữ liệu lưu hỏng hoặc lạ | Đạt | kiểm tra logic |
 | 63 | Online trên bản mới: mới kiểm tra mở được bảng chơi online, chưa chạy lại trận hai máy | Chưa đủ | |
+| 64 | Thiết kế lại hình của 16 nhân vật cũ, thêm 4 nhân vật mới: Chú Tễu, Gióng, Cuội, Nàng Ốc. Ảnh 01–36 và video là hình cũ | Đạt | 37, 38 |
+| 65 | 20 tuyệt kỹ nổ trong trận, không lỗi; 4 nhân vật mới mặc cả áo đấu | Đạt | 40, kiểm tra logic |
+| 66 | Màn cốt truyện thành bản đồ hành trình: chọn hồi thì người chơi chạy tới, hồi khóa báo lý do, dùng được bàn phím, 3 cỡ màn hình, giảm chuyển động | Đạt | 39 |
+| 67 | Chạy lại 8 hồi, đấu máy, đánh đôi, hai người, tập luyện, đại hội, dữ liệu lưu hỏng | Đạt | kiểm tra logic |
+| 68 | Thời gian vẽ khung 816 và 583 ms so với 826 và 581 ms bản trước; mở game lâu hơn khoảng 0,5 giây (máy thử không có card đồ họa) | Đạt | đo trực tiếp |
+| 69 | 23 cây hiệu ứng (172 lớp) hợp lệ theo schema 4.3 | Đạt | kiểm bằng `jsonschema` |
 
 ## Phần dùng từ GameFactory-3A
 
@@ -75,6 +81,14 @@ Chạy trên Chromium headless, đồ họa giả lập bằng CPU. Người ch�
 Video: `video-tuyet-ky.mp4`. Video có 6 nhân vật: Tí, Phượng, Tiểu Hầu, Đạo Sĩ, Bếp Trưởng, Miêu Miêu. Tình huống trong video và ảnh 11, 17, 18 được dựng sẵn (đặt cầu và làm đầy khí) để quay trọn tuyệt kỹ.
 
 Nhân vật chốn chùa là thiết kế riêng theo tinh thần truyện tranh võ hài, không sao chép nhân vật có bản quyền.
+
+## Phần dùng từ Agent Sprite Forge
+
+[Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) của 0x0funky, giấy phép MIT. Hình được vẽ bằng mã, không dùng AI sinh ảnh.
+
+- Sprite: 14 chuỗi, 88 khung, dựng từ chính mô hình 3D trong game, qua `sheet_qc.py`, `build_animation_clips.py`, `export_engine.py`.
+- Tranh bản đồ: SVG theo `codeart2d`, qua `svg_render.py lint` (pass) và `render --strict-qc` (pass).
+- Cảnh báo còn lại của `sheet_qc.py` ở chuỗi chạy của Tí và Na: **warn** `identity_residual`, `phase_coverage`, `leg_alternation`, `torso_drift` (Tí 4.45, Na 3.05, ngưỡng 2.0). Chưa khai màu chân trước, chân sau cho công cụ nên phần đọc chân không chắc. Đã xem bằng mắt, hai chân đổi nhau bình thường.
 
 ## Chưa kiểm tra
 
